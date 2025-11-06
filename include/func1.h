@@ -4,4 +4,4 @@
 
 void foo(void);
 
-#endif // FUNC1_H
+#endif 
